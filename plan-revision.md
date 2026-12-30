@@ -109,7 +109,7 @@ Aussi posé dans un seul des deux : MVC et 3-tiers, limites du SSR, validation d
 
 ## À vérifier auprès des enseignants ou camarades
 
-- **Architecture** : documents autorisés ou non ? Le sujet « Jour » 2025-26 les autorisait, le sujet « Soir » non. Le sujet « Jour » est celui des GLID, pas des ARSI.
+- **Architecture** : documents autorisés ou non ? Le sujet « Jour » 2025-26 les autorisait, le sujet « Soir » non. Les deux sujets sont ceux des GLID, pas des ARSI.
 - **Cybersécurité** : le Drive contient les chapitres 1, 5 et IA. Y a-t-il des chapitres 2 à 4 ?
 - **Pentesting** : le cours 8 est absent du dossier Moodle.
 - **DevSecOps** : les supports passent de 01 à 03, puis à 07. Les autres ont-ils été vus ?
