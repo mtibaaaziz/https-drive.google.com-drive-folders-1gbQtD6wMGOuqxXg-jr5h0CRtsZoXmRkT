@@ -83,7 +83,7 @@ Matin 09h-12h, après-midi 14h-17h, soir 19h-21h. Coche au fur et à mesure.
 ## À maîtriser par matière
 
 **Architecture.** Questions présentes dans les deux sujets 2025-26 :
-- décrire Repository, JPA, Hibernate, JDBC, JpaRepository, @Entity, EntityManager, FetchType.EAGER (4 points sur le sujet « Jour ») ;
+- tableau de définitions sur la persistance (4 points), avec Repository, JPA, Hibernate, JDBC, JpaRepository, @Entity, EntityManager, FetchType.EAGER côté « Jour », et une autre liste côté « Soir » (DAO, ORM, Hibernate, @Query, etc.) ;
 - Spring IoC et injection de dépendances ;
 - description Maven d'un projet, trois dépendances, différence entre dépendance et plugin ;
 - méthodes requêtes de Spring Data, avec un exemple ;
